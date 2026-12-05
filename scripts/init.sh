@@ -13,7 +13,7 @@ cat <<EOF > ~/.databrickscfg
 host = $DATABRICKS_HOST
 client_id = $DATABRICKS_CLIENT_ID
 client_secret = $DATABRICKS_CLIENT_SECRET
-cluster_id = $DATABRICKS_CLUSTER_ID
+serverless_compute_id = auto
 EOF
 
 # Print config file
