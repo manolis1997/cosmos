@@ -16,8 +16,6 @@ client_secret = $DATABRICKS_CLIENT_SECRET
 serverless_compute_id = auto
 EOF
 
-# Print config file
-cat ~/.databrickscfg
 
 # Verify auth profiles
 databricks auth profiles
