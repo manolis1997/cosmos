@@ -1,11 +1,12 @@
 import os
 import yaml
+from functools import cached_property
 
 class ReadYaml:
     def __init__(self, table_name):
         self.table_name = table_name
 
-    @property
+    @cached_property
     def read_yaml(self):
         config_path = os.path.join(os.path.dirname(__file__), "..", "..", "configs", f"{self.table_name}.yaml")
         with open(config_path, "r") as f:
