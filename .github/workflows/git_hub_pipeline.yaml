@@ -19,10 +19,9 @@ jobs:
             run:
                 working-directory: ./pipeline/
         env:
-          DATABRICKS_HOST: https://adb-1738163877178133.13.azuredatabricks.net/
+          DATABRICKS_HOST: https://dbc-f8520358-f423.cloud.databricks.com/
           DATABRICKS_CLIENT_ID: ${{secrets.DEV_SP_CLIENT_ID}}
           DATABRICKS_CLIENT_SECRET: ${{secrets.DEV_SP_CLIENT_SECRET}}                                                                                                                                                                                                                              
-          DATABRICKS_CLUSTER_ID: ${{secrets.DEV_CLUSTER_ID}}   
         steps:
             - name: Checkout code # Pull the repo into ubuntu system
               uses: actions/checkout@v3
@@ -91,10 +90,9 @@ jobs:
     #     run:
     #       working-directory: ./pipeline/
     #   env:
-    #     DATABRICKS_HOST: https://adb-1738163877178133.13.azuredatabricks.net/
+    #     DATABRICKS_HOST: https://dbc-f8520358-f423.cloud.databricks.com/
     #     DATABRICKS_CLIENT_ID: ${{secrets.DEV_SP_CLIENT_ID}}
     #     DATABRICKS_CLIENT_SECRET: ${{secrets.DEV_SP_CLIENT_SECRET}}
-    #     DATABRICKS_CLUSTER_ID: ${{secrets.DEV_CLUSTER_ID}}
 
     #   steps:
     #     - name: Checkout code
