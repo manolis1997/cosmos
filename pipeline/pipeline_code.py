@@ -3,7 +3,7 @@ import os
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from src.bronze_layer import create_bronze_table
+from src.bronze_layer import create_bronze_tables as create_bronze_table
 from src.silver_layer_transformation import silver_transformation
 from utils.read_yaml.read_yaml import ReadYaml
 from utils.spark_session.spark_class import SparkClass
